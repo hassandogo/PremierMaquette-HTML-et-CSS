@@ -1,0 +1,463 @@
+* {
+  margin: 0;
+}
+html,
+body {
+  /* overflow-x: hidden; */
+  font-family: "manrope" sans-serif;
+  background-color: white;
+  font-size: 1em;
+}
+
+header {
+  background-color: #c2c5c9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 30px;
+  position: fixed;
+  width: 97%;
+}
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rond-left {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background-color: #fa6e7a;
+}
+
+.rond-left1 {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background-color: #ffd25e;
+}
+
+.rond-left2 {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background-color: #6bca2c;
+}
+
+.header-milieu {
+  width: 70%;
+  background-color: #f8f9f9;
+  border-radius: 4px;
+  padding: 8px;
+}
+
+.header-right {
+  display: flex;
+  gap: 8px;
+}
+
+.header-right p {
+  width: 16px;
+  padding: 10px;
+  border-radius: 4px;
+  background-color: #f8f9f9;
+}
+
+.section-fist {
+  background-image: url(images/portfolio/paysage1.jpg);
+  background-size: cover;
+  height: 70vh;
+}
+
+section {
+  padding: 20px 40px;
+  width: 100%;
+}
+
+.section-1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 60px;
+  width: 100%;
+}
+.section-1 h2 {
+  width: 60%;
+}
+
+.section-1 a {
+  padding: 16px;
+  background-color: #787be5;
+  color: #f8f9f9;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+a:hover{
+  background-color: #6669c0;
+}
+.div-paragraphe {
+  width: 100%;
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  margin-left: 15%;
+}
+.div-paragraphe h1 {
+  font-size: 40px;
+  font-weight: 600;
+  width: 20%;
+}
+.div-paragraphe p {
+  width: 20%;
+  font-size: 18px;
+}
+.section-2 {
+  display: flex;
+  padding-top: 60px;
+  gap: 40px;
+}
+
+.section-2 img {
+  width: 40%;
+  border-radius: 8px;
+  background-size: cover;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section-2 div {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 20px;
+}
+
+.section-2 h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+.section-2 p {
+  line-height: 1.6;
+  font-weight: 300;
+}
+
+.section-2 a {
+  display: inline-block;
+  padding: 10px 20px;
+  text-decoration: none;
+  background-color: #787be5;
+  color: #f8f9f9;
+  border-radius: 5px;
+  font-size: 16px;
+  text-align: center;
+  width: 150px;
+}
+
+.section-3 {
+  background-image: url(images/portfolio/paysage3.jpg);
+  background-size: cover;
+  height: 80vh;
+}
+.section-3 h1 {
+  text-align: center;
+  font-size: 28px;
+  padding-top: 40px;
+}
+.section-img {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  gap: 5rem;
+}
+
+.section-img div {
+  height: 20rem;
+  width: 20%;
+  background-color: #f8f9f9;
+}
+
+.section-img div img {
+  width: 100%;
+  background-size: cover;
+}
+
+.section-img h2 {
+  text-align: center;
+  padding: 10px;
+}
+
+.section-img p {
+  text-align: center;
+}
+
+.section-4 {
+  display: flex;
+  justify-content: center;
+  padding-top: 60px;
+  gap: 40px;
+}
+
+.section-4 p {
+  width: 35%;
+  font-size: 30px;
+  font-weight: 400;
+  padding-top: 20px;
+}
+
+span {
+  color: #787be5;
+}
+
+.section-4 img {
+  width: 35%;
+  border-radius: 8px;
+  background-size: cover;
+  border-radius: 4px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section-5 {
+  background-image: url(images/portfolio/paysage4.jpg);
+  display: flex;
+  padding: 60px;
+}
+.section-5 h1 {
+  width: 50%;
+  font-size: 40px;
+  padding-left: 40px;
+}
+
+.section-5 div {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.section-5 div a {
+  text-decoration: none;
+}
+
+.section-6 {
+  display: flex;
+  padding-top: 60px;
+  gap: 40px;
+}
+.section-6 img {
+  width: 30%;
+  height: 30rem;
+  border-radius: 8px;
+  background-size: cover;
+}
+
+footer {
+  display: flex;
+  padding: 60px;
+}
+
+footer h1 {
+  width: 100%;
+  font-size: 40px;
+  padding-left: 40px;
+}
+
+footer div {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-div {
+  gap: 20px;
+}
+
+.footer-div p {
+  color: gray;
+}
+
+@media (max-width: 768px) {
+  header {
+    display: flex;
+  }
+  .header-milieu {
+    width: 50%;
+  }
+  .section-fist {
+    height: 40vh;
+  }
+  .section-1 {
+    width: 80%;
+  }
+  .section-1 a {
+    padding: 10px;
+    width: 140px;
+    font-size: 16px;
+  }
+  .div-paragraphe {
+    width: 50%;
+    height: 30vh;
+    margin-left: 0;
+  }
+  .section-1 h2,
+  .div-paragraphe h1,
+  .div-paragraphe p {
+    width: 100%;
+  }
+  .section-3 {
+    height: 50vh;
+  }
+  .section-3 h1 {
+    padding-top: 60px;
+  }
+  .section-img {
+    gap: 2rem;
+  }
+
+  .section-img div {
+    height: 14rem;
+    width: 25%;
+  }
+
+  .section-img h2 {
+    padding: 8px;
+    font-size: 16px;
+  }
+
+  .section-img p {
+    font-size: 13px;
+  }
+  .section-6 {
+    gap: 10px;
+  }
+
+  .section-6 img {
+    width: 30%;
+    height: 20rem;
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    padding: 8px 15px;
+  }
+  .header-milieu {
+    width: 40%;
+  }
+
+  .section-fist {
+    height: 35vh;
+  }
+  .section-1 {
+    width: 70%;
+  }
+  .section-1 a {
+    padding: 8px;
+    width: 140px;
+    font-size: 13px;
+  }
+  .div-paragraphe {
+    width: 40%;
+    height: 20vh;
+    margin-left: 0;
+  }
+  .div-paragraphe h1 {
+    font-size: 16px;
+    width: 100%;
+  }
+
+  .section-2 {
+    display: flex;
+    flex-direction: column;
+    padding-top: 6px;
+    gap: 20px;
+  }
+
+  .section-2 img {
+    padding-top: 20px;
+    width: 80%;
+  }
+
+  .section-2 div {
+    width: 90%;
+    gap: 8px;
+    padding-top: 10px;
+  }
+
+  .section-2 h1 {
+    font-size: 32px;
+    margin-bottom: 0;
+  }
+
+  .section-3 {
+    height: 100%;
+    width: 100%;
+  }
+  .section-3 h1 {
+    padding-top: 0px;
+  }
+  .section-img {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    gap: 2rem;
+  }
+
+  .section-img div {
+    height: 19rem;
+    width: 80%;
+  }
+  .section-img div img {
+    width: 100%;
+  }
+
+  .section-4 {
+    display: flex;
+    flex-direction: column;
+    padding-top: 30px;
+    gap: 20px;
+  }
+
+  .section-4 p {
+    width: 80%;
+    font-size: 18px;
+    padding-top: 0;
+  }
+
+  .section-4 img {
+    width: 80%;
+  }
+
+  .section-5 {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+  }
+  .section-5 h1 {
+    width: 100%;
+    font-size: 40px;
+  }
+
+  .section-5 div {
+    width: 95%;
+    gap: 10px;
+  }
+
+  .section-6 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .section-6 img {
+    width: 80%;
+    height: 25rem;
+  }
+
+  footer {
+    padding: 20px;
+  }
+}
